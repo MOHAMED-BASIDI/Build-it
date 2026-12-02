@@ -1,0 +1,259 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+    width: 100vw;
+    height: 100vh;
+background-color: #f8fafc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.all{
+
+
+    width: 90%;
+    height: 80%;
+
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.left{
+    
+
+    width: 50%;
+    height: 100%;
+} 
+.image{
+    position:fixed;
+    padding-bottom: 7.5rem;
+    padding-right: 5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    height: 100%
+}
+img{
+
+    width: 20vw; 
+    border-radius: 15px;
+}
+.trenches-1{
+    position: relative;
+    background: rgba(255, 255, 255, 0.8);
+    width: 10rem;
+    height: 3rem;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.7rem;
+}
+.button-image-1{
+    
+    position: absolute;
+      padding-top: 5rem;
+      padding-left: 5rem;
+    height: 20vh;
+}
+.button-image-2{
+    position: absolute;
+    padding-left: 20rem;
+    padding-top: 22rem;
+    height: 20vh;
+}
+.trenches2:hover {
+    transition: 0.5s;
+    width: 11rem;
+    color: #d11f63;
+}
+.trenches-1:hover{
+    transition: 0.5s;
+    width: 11rem;
+    color: #d11f63;
+}
+.trenches2{
+    
+    position: relative;
+    background: rgba(255, 255, 255, 0.8);
+    width: 10rem;
+    height: 3rem;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.7rem;
+}
+
+svg{
+    color: #fe431e;
+}
+.button-svg{
+    background-color: #feecea;
+    height: 2rem;
+    width: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 9px;
+}
+
+.right{
+    
+
+width: 50%;
+height: 100%;
+display: flex;
+flex-direction: column;
+justify-content: space-around;
+
+}
+
+.button-top>button{
+    width: 10rem;
+    height: 1.3rem;
+    border-radius: 10px;
+    color: #fe5b3d;
+    border: none ;
+    background-color: #f9e9e7;
+    font-size: 70%;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.buil-it-bottom{
+    
+    display: flex;
+    gap: 4px;
+}
+.buil-it-color{
+        color: #ff9d94;
+  background-image: linear-gradient(to right, #da4a23 6%, #d11f63 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  width: fit-content;
+}
+.text{
+    color: gray;
+    width: 85%;
+    font-family: 'Inter', sans-serif;
+}
+
+
+.button-all{
+    width: 85%;
+    height: 8vh;
+    display: flex;
+    gap: 1rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.button-all>div>button{
+    width: 8rem;
+    height: 3rem;
+    border:solid 1.5px rgb(236, 230, 230);
+    border-radius: 9px;
+    background-color: #ffffff;
+}
+.button-all>div{
+    width: 9rem;
+    height: 4rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button-all>div>button:hover{
+    transition: 0.1s;
+    width: 8.2rem;
+    height: 3.2rem;
+
+}
+.button-bottom>.div1{
+       display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 10rem;
+    height: 2rem;
+    border-radius: 9px;
+    border: none;
+    color: #f9e9e7;
+    background-image: linear-gradient(to right, #da4a23 6% , #d11f63 100%)
+}
+.button-bottom>.div1:hover{
+    transition: 0.5s;
+    width: 10.7rem;
+    height: 2.7rem;
+    background-image: linear-gradient(to right,#d11f63 100% ,#da4a23  6%)
+
+}
+.button-bottom{
+    display: flex;
+    gap: 1rem;
+}
+
+
+
+
+
+
+
+
+
+
+/* .button-image{
+    background-color: green;
+
+    height: 80%;
+     padding-right: 34rem;
+    padding-bottom: 15rem; 
+    position: absolute;
+}  */
+/* .trenches{
+    position: absolute;
+        display: flex;
+    flex-direction: column;
+    padding-left: 8rem;
+    padding-top: 10rem;
+    width: 8rem;
+    background-color: #d11f63;
+}
+.lives{
+    position: absolute;
+    background-color: aquamarine;
+    padding-left:23rem;
+    padding-top: 8rem;
+}
+.button-image1{
+    background-color: #211e1e;
+    width: 10rem;
+    height: 3rem;
+}
+
+
+
+
+.image{
+    padding-right: 20rem;
+    position: fixed;
+    background-color: blue;
+    padding-left: 8rem;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+img{
+    width: 15rem;
+    border-radius: 10px;
+} */
